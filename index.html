@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <aside class="sidebar">
+            <section class="nav-panel">
+                <div class="nav-item active"><i class="fa-solid fa-house"></i><span>Home</span></div>
+                <div class="nav-item"><i class="fa-solid fa-magnifying-glass"></i><span>Search</span></div>
+            </section>
+
+            <section class="library-panel">
+                <div class="library-head">
+                    <div class="left">
+                        <img src="library_icon.png" alt="Library">
+                        <span>Your Library</span>
+                    </div>
+                    <span class="plus-btn">+</span>
+                </div>
+
+                <article class="library-card">
+                    <h3>Create your first playlist</h3>
+                    <p>It's easy, we'll help you</p>
+                    <button class="btn">Create playlist</button>
+                </article>
+
+                <article class="library-card">
+                    <h3>Let's find some podcasts to follow</h3>
+                    <p>We'll keep you updated on new episodes</p>
+                    <button class="btn">Browse podcasts</button>
+                </article>
+            </section>
+        </aside>
+
+        <section class="main">
+            <header class="topbar">
+                <div class="arrows">
+                    <div class="circle-icon"><i class="fa-solid fa-chevron-left"></i></div>
+                    <div class="circle-icon"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+
+                <div class="profile-actions">
+                    <div class="install-btn"><i class="fa-regular fa-circle-down"></i><span>Install App</span></div>
+                    <div class="user-icon"><i class="fa-regular fa-circle-user"></i></div>
+                </div>
+            </header>
+
+            <h1 class="section-title">Recently played</h1>
+
+            <section class="recent-grid padded">
+                <article class="recent-card">
+                    <div class="recent-cover">
+                        <span class="album-badge"><i class="fa-brands fa-spotify"></i></span>
+                        <img src="card1img.jpeg" alt="Top 50 - Global">
+                    </div>
+                    <h3>Top 50 - Global</h3>
+                    <p>Your daily update of the most played tracks right now - Global</p>
+                </article>
+            </section>
+
+            <div class="subhead padded">
+                <h2>Spotify original &amp; exclusive podcasts</h2>
+                <a href="#">Show all</a>
+            </div>
+
+            <section class="podcast-grid padded">
+                <article class="podcast-card">
+                    <img src="card2img.jpeg" alt="True Story Bro! with Triggered Insaan">
+                    <h3>True Story Bro! with T...</h3>
+                    <p>Spotify</p>
+                </article>
+
+                <article class="podcast-card">
+                    <img src="card3img.jpeg" alt="Chanakya Niti">
+                    <h3>Chanakya Niti</h3>
+                    <p>Kiran Chavda</p>
+                </article>
+
+                <article class="podcast-card">
+                    <img src="card4img.jpeg" alt="The Horror Show by K...">
+                    <h3>The Horror Show by K...</h3>
+                    <p>TMV Studios</p>
+                </article>
+            </section>
+        </section>
+    </main>
+</body>
+
+</html>
